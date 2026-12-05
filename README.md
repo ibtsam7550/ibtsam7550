@@ -29,7 +29,7 @@ The levels below are conservative self-assessment descriptions based on my pract
 
 1. Began my Bachelor of Mathematics at the University of Education in 2018.
 2. Developed foundations in probability, statistics, and linear algebra during my degree.
-3. Completed my mathematics degree in 2022.
+3. Completed my mathematics degree in 2023.
 4. Applied analytical thinking in mathematics teaching and assessment analysis.
 5. Expanded my technical learning through Linux, Bash, and cloud-computing practice.
 6. Earned the AWS Certified Solutions Architect - Associate certification.
